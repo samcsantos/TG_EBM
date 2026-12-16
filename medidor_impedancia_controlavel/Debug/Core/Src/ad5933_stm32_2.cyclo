@@ -1,0 +1,17 @@
+../Core/Src/ad5933_stm32_2.c:22:26:AD5933_FrequencyToCode	5
+../Core/Src/ad5933_stm32_2.c:61:26:AD5933_ReadByte	2
+../Core/Src/ad5933_stm32_2.c:76:6:AD5933_Init	2
+../Core/Src/ad5933_stm32_2.c:97:19:AD5933_SetRegisterValue	7
+../Core/Src/ad5933_stm32_2.c:153:19:AD5933_GetRegisterValue	8
+../Core/Src/ad5933_stm32_2.c:205:19:AD5933_Reset	3
+../Core/Src/ad5933_stm32_2.c:219:19:AD5933_SetSystemClock	8
+../Core/Src/ad5933_stm32_2.c:257:19:AD5933_SetRangeAndGain	6
+../Core/Src/ad5933_stm32_2.c:294:19:AD5933_SetSettlingTime	7
+../Core/Src/ad5933_stm32_2.c:330:19:AD5933_ConfigSweep	8
+../Core/Src/ad5933_stm32_2.c:391:19:AD5933_StartSweep	6
+../Core/Src/ad5933_stm32_2.c:440:19:AD5933_IncrementFrequency	3
+../Core/Src/ad5933_stm32_2.c:455:19:AD5933_IsDataReady	5
+../Core/Src/ad5933_stm32_2.c:482:19:AD5933_IsSweepDone	5
+../Core/Src/ad5933_stm32_2.c:513:19:AD5933_GetData	7
+../Core/Src/ad5933_stm32_2.c:571:8:AD5933_CalculateGainFactor	4
+../Core/Src/ad5933_stm32_2.c:614:8:AD5933_CalculateImpedance	4

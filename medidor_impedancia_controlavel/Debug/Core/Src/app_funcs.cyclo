@@ -1,0 +1,15 @@
+../Core/Src/app_funcs.c:11:6:usb_putc	4
+../Core/Src/app_funcs.c:23:6:usb_puts	2
+../Core/Src/app_funcs.c:28:6:usb_u32	4
+../Core/Src/app_funcs.c:37:6:usb_i32	2
+../Core/Src/app_funcs.c:43:6:usb_fixed	6
+../Core/Src/app_funcs.c:69:7:range_vrms	5
+../Core/Src/app_funcs.c:81:7:range_rout	5
+../Core/Src/app_funcs.c:102:6:calc_impedance	2
+../Core/Src/app_funcs.c:122:17:parse_u32	6
+../Core/Src/app_funcs.c:137:13:to_upper	4
+../Core/Src/app_funcs.c:150:6:parse_cmd	24
+../Core/Src/app_funcs.c:255:6:print_banner	1
+../Core/Src/app_funcs.c:261:6:print_help	1
+../Core/Src/app_funcs.c:270:6:print_cfg	6
+../Core/Src/app_funcs.c:292:6:print_csv	1
