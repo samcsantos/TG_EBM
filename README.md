@@ -61,13 +61,8 @@ Com o STM32CubeIDE aberto:
 1. Selecione uma pasta para o workspace, caso ainda não tenha configurado uma.
 2. No menu superior, acesse `File > Import...`.
 3. Na janela de importação, selecione `General > Existing Projects into Workspace` e clique em `Next`.
-
-   ![Importação de projeto existente](diagramas/importar_projeto.png)
-
 4. Em `Select root directory`, clique em `Browse` e localize a pasta `medidor_impedancia_controlavel`, presente no repositório baixado.
 5. O CubeIDE deverá identificar automaticamente o projeto. Selecione-o na lista e clique em `Finish`.
-
-   ![Seleção da pasta do projeto](diagramas/selecionar_projeto.png)
 
 Após a importação, o projeto deverá aparecer no painel `Project Explorer`.
 
@@ -80,9 +75,6 @@ Com o projeto importado:
 1. Selecione `medidor_impedancia_controlavel` no painel `Project Explorer`.
 2. Verifique se a configuração ativa é `Debug`.
 3. Acesse `Project > Build Project` ou clique no ícone de martelo na barra superior.
-
-   ![Compilação do firmware](diagramas/compilar_projeto.png)
-
 4. Aguarde a conclusão da compilação.
 
 Se não houver erros, o executável será gerado na pasta `Debug`, com o nome `medidor_impedancia_controlavel.elf`.
@@ -100,8 +92,6 @@ As conexões necessárias entre o ST-Link e a Blue Pill são:
 | GND | GND |
 | 3.3 V | 3.3 V (se utilizado para alimentação) |
 
-![Ligação do ST-Link à Blue Pill](diagramas/conexao_stlink.png)
-
 **Atenção:** verifique a alimentação da placa antes de realizar as conexões. O STM32F103C8T6 trabalha com alimentação de 3,3 V. Evite alimentar a placa simultaneamente por fontes diferentes sem verificar as conexões elétricas.
 
 ### 5. Gravação do firmware
@@ -113,15 +103,9 @@ Com a Blue Pill conectada ao computador por meio do ST-Link:
 1. Selecione o projeto no `Project Explorer`.
 2. Na barra superior, clique na seta ao lado do botão `Debug`.
 3. Selecione a configuração `medidor_impedancia_controlavel Debug`.
-
-   ![Seleção da configuração de depuração](diagramas/configuracao_debug.png)
-
 4. O CubeIDE realizará a compilação, caso necessário, e iniciará a conexão com o ST-Link.
 5. Na primeira execução, poderá aparecer uma janela solicitando autorização para alternar para a perspectiva de depuração. Selecione `Switch`.
-
 6. Após a gravação, o programa poderá permanecer pausado no início da execução. Clique em `Resume` (ícone de reprodução verde) ou pressione `F8` para iniciar o firmware.
-
-   ![Execução do firmware](diagramas/executar_firmware.png)
 
 Depois disso, a programação estará concluída. Para executar o firmware novamente sem utilizar o ambiente de depuração, basta reiniciar a placa.
 
