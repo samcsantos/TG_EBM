@@ -48,6 +48,8 @@ O firmware foi desenvolvido no STM32CubeIDE, utilizando o STM32F103C8T6. O proje
 
 Para compilar e gravar o firmware, é necessário instalar o STM32CubeIDE, disponibilizado gratuitamente pela STMicroelectronics.
 
+**Importante:** Neste projeto foi utilizada a versão 1.19 para Linux do STM32CubeIDE.
+
 Download: https://www.st.com/en/development-tools/stm32cubeide.html
 
 Após a instalação, baixe o repositório para o computador. Isso pode ser feito utilizando a opção `Code > Download ZIP` na página do GitHub ou clonando o repositório com Git.
